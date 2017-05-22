@@ -1,2 +1,12 @@
-Welcome to the our project wiki.
-Here we can discuss, what we set up in our meetings etc.
+Languages:
+Proposal (Neele):
+German
+English
+Swedish
+Finnish
+Bulgarian
+Korean
+Spanish /Portuguese
+Thai
+Russian
+Islandic
