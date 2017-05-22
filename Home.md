@@ -1,5 +1,5 @@
 Languages:
-Proposal (Neele):
+Proposal (Neele&Nora):
 German  
 
 English  
