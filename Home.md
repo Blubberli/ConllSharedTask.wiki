@@ -3,19 +3,19 @@ Proposal (Neele):
 German  
 
 English  
-
-Swedish  
+  
 
 Finnish  
 
 Bulgarian  
 
-Korean  
+Chinesisch  
 
-Spanish /Portuguese  
+Spanish    
 
-Thai  
+Hebrew  
 
 Russian  
-
-Islandic
+  
+Türkisch  
+Arabisch
